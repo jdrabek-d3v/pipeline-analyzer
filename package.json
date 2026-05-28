@@ -1,0 +1,41 @@
+{
+  "name": "pipeline-analyzer",
+  "version": "0.1.0",
+  "description": "Self-hosted dashboard for GitLab CI pipeline durations, stage breakdowns, runner attribution and test counts. SQLite-cached, dependency-light.",
+  "private": false,
+  "type": "commonjs",
+  "main": "server.js",
+  "bin": {
+    "pipeline-analyzer": "./bin/pipeline-analyzer.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "express": "^4.21.2"
+  },
+  "keywords": [
+    "gitlab",
+    "ci",
+    "pipeline",
+    "dashboard",
+    "metrics",
+    "devops",
+    "charts"
+  ],
+  "author": "jdrabek (https://github.com/jdrabek-d3v)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jdrabek-d3v/pipeline-analyzer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jdrabek-d3v/pipeline-analyzer/issues"
+  },
+  "homepage": "https://github.com/jdrabek-d3v/pipeline-analyzer#readme"
+}

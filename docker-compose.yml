@@ -1,0 +1,16 @@
+name: pipeline-analyzer
+
+services:
+  app:
+    build: .
+    image: pipeline-analyzer:latest
+    restart: unless-stopped
+    ports:
+      - "3005:3005"
+    env_file:
+      - .env
+    volumes:
+      - data:/data
+
+volumes:
+  data:
